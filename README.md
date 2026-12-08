@@ -24,7 +24,7 @@ Hastane kan taleplerini tahmin eden, bağışçı yorgunluğunu dikkate alarak a
 
 ## Kurulum ve Çalıştırma
 ```bash
-git clone [https://github.com/mehmetbarankaya/kan-bagisi-talep-tahmini.git](https://github.com/mehmetbarankaya/Kan-ba-talep-tahmini.git)
+git clone https://github.com/mehmetbarankaya/kan-bagisi-talep-tahmini.git
 cd kan-bagisi-talep-tahmini
 pip install -r requirements.txt
 streamlit run app.py
