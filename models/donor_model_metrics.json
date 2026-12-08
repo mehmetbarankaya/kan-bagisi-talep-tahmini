@@ -1,0 +1,147 @@
+{
+  "model_type": "LightGBM Classifier (Pipeline + OneHotEncoder)",
+  "hyperparameters": {
+    "n_estimators": 600,
+    "learning_rate": 0.01,
+    "num_leaves": 15,
+    "max_depth": 5,
+    "min_child_samples": 20,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8
+  },
+  "train_size": 8000,
+  "test_size": 2000,
+  "cv_5_fold": {
+    "accuracy": {
+      "train_mean": 0.7912,
+      "val_mean": 0.7589,
+      "val_std": 0.0089,
+      "gap": 0.0323,
+      "val_folds": [
+        0.7662,
+        0.7531,
+        0.745,
+        0.7606,
+        0.7694
+      ]
+    },
+    "precision": {
+      "train_mean": 0.7277,
+      "val_mean": 0.6908,
+      "val_std": 0.0145,
+      "gap": 0.037,
+      "val_folds": [
+        0.703,
+        0.6782,
+        0.6726,
+        0.6891,
+        0.711
+      ]
+    },
+    "recall": {
+      "train_mean": 0.7664,
+      "val_mean": 0.7234,
+      "val_std": 0.0093,
+      "gap": 0.043,
+      "val_folds": [
+        0.7227,
+        0.7321,
+        0.7103,
+        0.7352,
+        0.7165
+      ]
+    },
+    "f1": {
+      "train_mean": 0.7465,
+      "val_mean": 0.7066,
+      "val_std": 0.0085,
+      "gap": 0.0399,
+      "val_folds": [
+        0.7127,
+        0.7041,
+        0.6909,
+        0.7114,
+        0.7137
+      ]
+    },
+    "roc_auc": {
+      "train_mean": 0.8772,
+      "val_mean": 0.8432,
+      "val_std": 0.0055,
+      "gap": 0.0341,
+      "val_folds": [
+        0.843,
+        0.8485,
+        0.8366,
+        0.8377,
+        0.85
+      ]
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.764,
+    "precision": 0.6914,
+    "recall": 0.7431,
+    "f1": 0.7163,
+    "roc_auc": 0.8476,
+    "confusion_matrix": {
+      "tn": 932,
+      "fp": 266,
+      "fn": 206,
+      "tp": 596
+    }
+  },
+  "top_features_by_gain": [
+    {
+      "Feature": "Is_Eligible",
+      "Gain_%": 29.06,
+      "Split_Count": 401
+    },
+    {
+      "Feature": "Ignored_Streak",
+      "Gain_%": 22.04,
+      "Split_Count": 789
+    },
+    {
+      "Feature": "Past_Response_Rate",
+      "Gain_%": 12.47,
+      "Split_Count": 1560
+    },
+    {
+      "Feature": "Distance_km",
+      "Gain_%": 11.55,
+      "Split_Count": 1777
+    },
+    {
+      "Feature": "Notifications_Last_30d",
+      "Gain_%": 11.36,
+      "Split_Count": 967
+    },
+    {
+      "Feature": "Last_Donation_Days",
+      "Gain_%": 9.21,
+      "Split_Count": 1280
+    },
+    {
+      "Feature": "Age",
+      "Gain_%": 1.78,
+      "Split_Count": 667
+    },
+    {
+      "Feature": "Total_Donations",
+      "Gain_%": 1.36,
+      "Split_Count": 486
+    },
+    {
+      "Feature": "Blood_Group_0+",
+      "Gain_%": 0.31,
+      "Split_Count": 116
+    },
+    {
+      "Feature": "Blood_Group_A+",
+      "Gain_%": 0.21,
+      "Split_Count": 74
+    }
+  ]
+}
